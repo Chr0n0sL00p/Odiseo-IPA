@@ -111,7 +111,7 @@ struct COOView: View {
         .background(Color(.systemBackground))
         .overlay(Divider(), alignment: .top)
       }
-      .navigationTitle("J.A.R.V.I.S. · COO")
+      .navigationTitle("Odiseo · COO")
       .navigationBarTitleDisplayMode(.inline)
       .toolbar {
         ToolbarItem(placement: .navigationBarTrailing) {
@@ -180,7 +180,7 @@ struct COOView: View {
     } else if msg.type == "voice" && !msg.audioURL.isEmpty {
       VStack(alignment: .leading, spacing: 8) {
         HStack {
-          Label("Voz J.A.R.V.I.S. (Piper)", systemImage: "waveform")
+          Label("Voz Odiseo (Piper)", systemImage: "waveform")
             .font(.caption.weight(.bold))
           Spacer()
           Text(msg.timestamp)

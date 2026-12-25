@@ -53,7 +53,7 @@ final class OdiseoStore: NSObject, ObservableObject {
     COOMessage(
       isUser: false,
       type: "text",
-      text: "👋 Hola Abraham. Soy J.A.R.V.I.S. (COO · 100% Groq, 0 tokens Antigravity). Conectado directo a Odiseo sobre Tailscale.",
+      text: "👋 Hola Abraham. Soy Odiseo (COO · 100% Groq, 0 tokens Antigravity). Conectado directo a tu servidor sobre Tailscale.",
       rawCopy: "",
       audioURL: "",
       timestamp: "Ahora"

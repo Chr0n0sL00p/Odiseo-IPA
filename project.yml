@@ -1,0 +1,31 @@
+name: Odiseo
+options:
+  bundleIdPrefix: cl.abraham
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Odiseo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cl.abraham.odiseo
+        PRODUCT_NAME: Odiseo
+        INFOPLIST_KEY_CFBundleDisplayName: Odiseo
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Odiseo usa el micrófono para grabar notas de voz hacia tu COO (Groq Whisper)."
+        INFOPLIST_KEY_NSFaceIDUsageDescription: "Odiseo usa Face ID para proteger el acceso a tu servidor y Terminal Antigravity."
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Odiseo se conecta directamente a tu servidor privado sobre Tailscale/LAN."
+        GENERATE_INFOPLIST_FILE: YES
